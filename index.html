@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ZenPane</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <img src="zenpane_logo.png" alt="ZenPane Logo" class="logo" />
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home">
+        <h2>Welcome to ZenPane</h2>
+        <p>Crystal-clear windows with calm, professional service.</p>
+      </section>
+
+      <section id="pricing">
+        <h2>Pricing</h2>
+        <div class="pricing-cards">
+          <div class="card">
+            <h3>Basic</h3>
+            <p>$50 / visit</p>
+            <ul>
+              <li>Exterior windows</li>
+              <li>Up to 10 panes</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Standard</h3>
+            <p>$80 / visit</p>
+            <ul>
+              <li>Exterior & interior</li>
+              <li>Up to 20 panes</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Premium</h3>
+            <p>$120 / visit</p>
+            <ul>
+              <li>All windows</li>
+              <li>Up to 30 panes + screens</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="booking">
+        <h2>Book an Appointment</h2>
+        <div id="calendly-inline-widget" style="min-width:320px; height:630px;"></div>
+      </section>
+
+      <section id="about">
+        <h2>About Us</h2>
+        <p>ZenPane brings clarity to your windows and your day. Our mission is simple: deliver spotless windows with a calm, professional approach that customers trust.</p>
+      </section>
+
+      <section id="contact">
+        <h2>Contact Us</h2>
+        <form action="https://formsubmit.co/callumjhooker@gmail.com" method="POST">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Your Email" required />
+          <textarea name="message" placeholder="Your Message" required></textarea>
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 ZenPane</p>
+    </footer>
+  </div>
+
+  <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript"></script>
+  <script type="text/javascript">
+    Calendly.initInlineWidget({
+      url: 'https://calendly.com/zenpane',
+      parentElement: document.getElementById('calendly-inline-widget'),
+      prefill: {},
+      utm: {}
+    });
+  </script>
+</body>
+</html>
